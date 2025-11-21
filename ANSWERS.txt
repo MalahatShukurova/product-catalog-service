@@ -1,0 +1,34 @@
+PART 1: PROJECT SETUP & DEPENDENCIES
+- What does each starter provide?
+- Why use Lombok?
+- What is spring-boot-configuration-processor for?
+
+PART 2: ENTITY MODEL WITH LOMBOK
+- What does @Data annotation do?
+- What does @Builder provide?
+- How many lines of code did Lombok save?
+
+PART 3: BASE CONFIGURATION FILE
+- Why use context-path: /api?
+- Which actuator endpoints are exposed? : health, info, metrics
+
+
+PART 4: DEVELOPMENT PROFILE CONFIGURATION
+- Why expose all actuator endpoints in dev?
+- What custom properties would be useful?
+
+PART 5: PRODUCTION PROFILE CONFIGURATION
+- Why limit actuator endpoints in production?
+- Why use environment variables for API key?
+- Why different logging levels?
+
+PART 6: TEST PROFILE CONFIGURATION
+- Why use port 0 for tests?
+
+PART 7: CUSTOM CONFIGURATION PROPERTIES CLASS
+- How does @ConfigurationProperties work?
+- Why use nested classes?
+
+PART 8: APPLICATION MAIN CLASS
+- What does @SpringBootApplication do?
+- How access environment at runtime?

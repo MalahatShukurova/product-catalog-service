@@ -1,0 +1,26 @@
+server:
+  port: 8081
+logging:
+  level:
+    root: info
+    orient.academy.productcatalogservice: debug
+    org.springframework.web: debug
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
+  endpoint:
+    health:
+      show-details: always
+
+app:
+  env:
+    name: development
+  api:
+    key: dev-key-12345
+  cache:
+    enabled: false
+    ttl-minutes: 70
+

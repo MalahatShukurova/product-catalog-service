@@ -1,0 +1,25 @@
+server:
+  port: 8443
+
+logging:
+  level:
+    root: warn
+    orient.academy.productcatalogservice: info
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health, info
+  endpoint:
+    health:
+      show-details: never
+
+app:
+  env:
+    name: production
+  api:
+    key: ${API_KEY}
+  cache:
+    enabled: true
+    ttl-minutes: 80
