@@ -32,3 +32,10 @@ PART 7: CUSTOM CONFIGURATION PROPERTIES CLASS
 PART 8: APPLICATION MAIN CLASS
 - What does @SpringBootApplication do?
 - How access environment at runtime?
+
+PART 9: PRODUCT MODEL IN SERVICE
+- Why use in-memory storage instead of database?
+
+PART 10: SERVICE LAYER
+- Why use @PostConstruct?
+- When should exceptions be thrown?
